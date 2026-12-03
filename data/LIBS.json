@@ -268,7 +268,21 @@
                    },
                    {
                        "buildId":  "LIBS",
+                       "platform":  "macarm64",
+                       "version":  "4.19.5",
+                       "type":  "Desktop",
+                       "goLive":  "1793249396202"
+                   },
+                   {
+                       "buildId":  "LIBS",
                        "platform":  "osx10-64",
+                       "version":  "4.19.5",
+                       "type":  "Desktop",
+                       "goLive":  "1793249396202"
+                   },
+                   {
+                       "buildId":  "LIBS",
+                       "platform":  "win32",
                        "version":  "4.19.5",
                        "type":  "Desktop",
                        "goLive":  "1793249396202"
@@ -282,17 +296,31 @@
                    },
                    {
                        "buildId":  "LIBS",
-                       "platform":  "macarm64",
-                       "version":  "4.19.5",
+                       "platform":  "win32",
+                       "version":  "4.20.2",
                        "type":  "Desktop",
-                       "goLive":  "1793249396202"
+                       "goLive":  "1796274075340"
                    },
                    {
                        "buildId":  "LIBS",
-                       "platform":  "win32",
-                       "version":  "4.19.5",
+                       "platform":  "winarm64",
+                       "version":  "4.20.2",
                        "type":  "Desktop",
-                       "goLive":  "1793249396202"
+                       "goLive":  "1796274075340"
+                   },
+                   {
+                       "buildId":  "LIBS",
+                       "platform":  "osx10-64",
+                       "version":  "4.20.2",
+                       "type":  "Desktop",
+                       "goLive":  "1796274075340"
+                   },
+                   {
+                       "buildId":  "LIBS",
+                       "platform":  "macarm64",
+                       "version":  "4.20.2",
+                       "type":  "Desktop",
+                       "goLive":  "1796274075340"
                    }
                ],
     "displayName":  "CC Library",
