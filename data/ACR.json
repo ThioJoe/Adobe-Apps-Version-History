@@ -1535,6 +1535,27 @@
                    },
                    {
                        "buildId":  "ACR",
+                       "platform":  "macuniversal",
+                       "version":  "19.0",
+                       "type":  "Desktop",
+                       "goLive":  "1794287520572"
+                   },
+                   {
+                       "buildId":  "ACR",
+                       "platform":  "win32",
+                       "version":  "19.0",
+                       "type":  "Desktop",
+                       "goLive":  "1794287520572"
+                   },
+                   {
+                       "buildId":  "ACR",
+                       "platform":  "winarm64",
+                       "version":  "19.0",
+                       "type":  "Desktop",
+                       "goLive":  "1794287520572"
+                   },
+                   {
+                       "buildId":  "ACR",
                        "platform":  "osx10-64",
                        "version":  "9.10",
                        "type":  "Desktop",
@@ -1662,23 +1683,23 @@
                    {
                        "buildId":  "ACR",
                        "platform":  "winarm64",
-                       "version":  "19.0",
+                       "version":  "19.0.1",
                        "type":  "Desktop",
-                       "goLive":  "1794287520572"
-                   },
-                   {
-                       "buildId":  "ACR",
-                       "platform":  "macuniversal",
-                       "version":  "19.0",
-                       "type":  "Desktop",
-                       "goLive":  "1794287520572"
+                       "goLive":  "1796702738392"
                    },
                    {
                        "buildId":  "ACR",
                        "platform":  "win32",
-                       "version":  "19.0",
+                       "version":  "19.0.1",
                        "type":  "Desktop",
-                       "goLive":  "1794287520572"
+                       "goLive":  "1796702738392"
+                   },
+                   {
+                       "buildId":  "ACR",
+                       "platform":  "macuniversal",
+                       "version":  "19.0.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796702738392"
                    }
                ],
     "displayName":  "Camera Raw",

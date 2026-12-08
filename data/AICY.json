@@ -296,10 +296,10 @@
                    },
                    {
                        "buildId":  "AICY",
-                       "platform":  "winarm64",
+                       "platform":  "macuniversal",
                        "version":  "22.0",
                        "type":  "Desktop",
-                       "goLive":  "1794287440628"
+                       "goLive":  "1794287416517"
                    },
                    {
                        "buildId":  "AICY",
@@ -310,10 +310,24 @@
                    },
                    {
                        "buildId":  "AICY",
-                       "platform":  "macuniversal",
+                       "platform":  "winarm64",
                        "version":  "22.0",
                        "type":  "Desktop",
-                       "goLive":  "1794287416517"
+                       "goLive":  "1794287440628"
+                   },
+                   {
+                       "buildId":  "AICY",
+                       "platform":  "macuniversal",
+                       "version":  "21.6.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796709027992"
+                   },
+                   {
+                       "buildId":  "AICY",
+                       "platform":  "win64",
+                       "version":  "21.6.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796708997835"
                    }
                ],
     "displayName":  "InCopy",

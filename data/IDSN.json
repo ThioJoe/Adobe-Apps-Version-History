@@ -426,6 +426,20 @@
                        "version":  "22.0",
                        "type":  "Desktop",
                        "goLive":  "1794287391386"
+                   },
+                   {
+                       "buildId":  "IDSN",
+                       "platform":  "macuniversal",
+                       "version":  "21.6.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796709114871"
+                   },
+                   {
+                       "buildId":  "IDSN",
+                       "platform":  "win64",
+                       "version":  "21.6.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796709058377"
                    }
                ],
     "displayName":  "InDesign",

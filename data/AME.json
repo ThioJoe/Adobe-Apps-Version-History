@@ -381,27 +381,6 @@
                    {
                        "buildId":  "AME",
                        "platform":  "macarm64",
-                       "version":  "27.0",
-                       "type":  "Desktop",
-                       "goLive":  "1794287342397"
-                   },
-                   {
-                       "buildId":  "AME",
-                       "platform":  "win64",
-                       "version":  "26.5.3",
-                       "type":  "Desktop",
-                       "goLive":  "1794287396220"
-                   },
-                   {
-                       "buildId":  "AME",
-                       "platform":  "winarm64",
-                       "version":  "27.0",
-                       "type":  "Desktop",
-                       "goLive":  "1794287342397"
-                   },
-                   {
-                       "buildId":  "AME",
-                       "platform":  "macarm64",
                        "version":  "26.5.3",
                        "type":  "Desktop",
                        "goLive":  "1794287396220"
@@ -416,9 +395,9 @@
                    {
                        "buildId":  "AME",
                        "platform":  "win64",
-                       "version":  "27.0",
+                       "version":  "26.5.3",
                        "type":  "Desktop",
-                       "goLive":  "1794287342397"
+                       "goLive":  "1794287396220"
                    },
                    {
                        "buildId":  "AME",
@@ -426,6 +405,48 @@
                        "version":  "26.5.3",
                        "type":  "Desktop",
                        "goLive":  "1794287396220"
+                   },
+                   {
+                       "buildId":  "AME",
+                       "platform":  "macarm64",
+                       "version":  "27.0",
+                       "type":  "Desktop",
+                       "goLive":  "1794287342397"
+                   },
+                   {
+                       "buildId":  "AME",
+                       "platform":  "win64",
+                       "version":  "27.0",
+                       "type":  "Desktop",
+                       "goLive":  "1794287342397"
+                   },
+                   {
+                       "buildId":  "AME",
+                       "platform":  "winarm64",
+                       "version":  "27.0",
+                       "type":  "Desktop",
+                       "goLive":  "1794287342397"
+                   },
+                   {
+                       "buildId":  "AME",
+                       "platform":  "win64",
+                       "version":  "27.0.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796663155516"
+                   },
+                   {
+                       "buildId":  "AME",
+                       "platform":  "winarm64",
+                       "version":  "27.0.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796663155516"
+                   },
+                   {
+                       "buildId":  "AME",
+                       "platform":  "macarm64",
+                       "version":  "27.0.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796663155516"
                    }
                ],
     "displayName":  "Media Encoder",

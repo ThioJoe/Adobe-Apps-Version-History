@@ -3,6 +3,27 @@
                    {
                        "buildId":  "LRCC",
                        "platform":  "macuniversal",
+                       "version":  "10.0",
+                       "type":  "Desktop",
+                       "goLive":  "1794287447119"
+                   },
+                   {
+                       "buildId":  "LRCC",
+                       "platform":  "win64",
+                       "version":  "10.0",
+                       "type":  "Desktop",
+                       "goLive":  "1794287447119"
+                   },
+                   {
+                       "buildId":  "LRCC",
+                       "platform":  "winarm64",
+                       "version":  "10.0",
+                       "type":  "Desktop",
+                       "goLive":  "1794287447119"
+                   },
+                   {
+                       "buildId":  "LRCC",
+                       "platform":  "macuniversal",
                        "version":  "6.5",
                        "type":  "Desktop",
                        "goLive":  "1692245108650"
@@ -423,23 +444,23 @@
                    {
                        "buildId":  "LRCC",
                        "platform":  "win64",
-                       "version":  "10.0",
+                       "version":  "10.0.1",
                        "type":  "Desktop",
-                       "goLive":  "1794287447119"
+                       "goLive":  "1796702633868"
                    },
                    {
                        "buildId":  "LRCC",
                        "platform":  "winarm64",
-                       "version":  "10.0",
+                       "version":  "10.0.1",
                        "type":  "Desktop",
-                       "goLive":  "1794287447119"
+                       "goLive":  "1796702633868"
                    },
                    {
                        "buildId":  "LRCC",
                        "platform":  "macuniversal",
-                       "version":  "10.0",
+                       "version":  "10.0.1",
                        "type":  "Desktop",
-                       "goLive":  "1794287447119"
+                       "goLive":  "1796702633868"
                    }
                ],
     "displayName":  "Lightroom",

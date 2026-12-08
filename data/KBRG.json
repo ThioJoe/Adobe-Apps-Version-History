@@ -338,6 +338,13 @@
                    },
                    {
                        "buildId":  "KBRG",
+                       "platform":  "macuniversal",
+                       "version":  "17.0.0",
+                       "type":  "Desktop",
+                       "goLive":  "1793104297604"
+                   },
+                   {
+                       "buildId":  "KBRG",
                        "platform":  "win64",
                        "version":  "17.0.0",
                        "type":  "Desktop",
@@ -346,9 +353,30 @@
                    {
                        "buildId":  "KBRG",
                        "platform":  "macuniversal",
-                       "version":  "17.0.0",
+                       "version":  "16.0.9",
                        "type":  "Desktop",
-                       "goLive":  "1793104297604"
+                       "goLive":  "1796639847956"
+                   },
+                   {
+                       "buildId":  "KBRG",
+                       "platform":  "win64",
+                       "version":  "17.0.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796639778575"
+                   },
+                   {
+                       "buildId":  "KBRG",
+                       "platform":  "macuniversal",
+                       "version":  "17.0.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796639778575"
+                   },
+                   {
+                       "buildId":  "KBRG",
+                       "platform":  "win64",
+                       "version":  "16.0.9",
+                       "type":  "Desktop",
+                       "goLive":  "1796639847956"
                    }
                ],
     "displayName":  "Bridge",

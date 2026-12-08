@@ -549,6 +549,27 @@
                    {
                        "buildId":  "PHSP",
                        "platform":  "macuniversal",
+                       "version":  "27.11.1",
+                       "type":  "Desktop",
+                       "goLive":  "1794287752599"
+                   },
+                   {
+                       "buildId":  "PHSP",
+                       "platform":  "win64",
+                       "version":  "27.11.1",
+                       "type":  "Desktop",
+                       "goLive":  "1794287752599"
+                   },
+                   {
+                       "buildId":  "PHSP",
+                       "platform":  "winarm64",
+                       "version":  "27.11.1",
+                       "type":  "Desktop",
+                       "goLive":  "1794287752599"
+                   },
+                   {
+                       "buildId":  "PHSP",
+                       "platform":  "macuniversal",
                        "version":  "27.2",
                        "type":  "Desktop",
                        "goLive":  "1765947718308"
@@ -752,23 +773,44 @@
                    {
                        "buildId":  "PHSP",
                        "platform":  "macuniversal",
-                       "version":  "27.11.1",
+                       "version":  "27.11.2",
                        "type":  "Desktop",
-                       "goLive":  "1794287752599"
-                   },
-                   {
-                       "buildId":  "PHSP",
-                       "platform":  "win64",
-                       "version":  "27.11.1",
-                       "type":  "Desktop",
-                       "goLive":  "1794287752599"
+                       "goLive":  "1796702649115"
                    },
                    {
                        "buildId":  "PHSP",
                        "platform":  "winarm64",
-                       "version":  "27.11.1",
+                       "version":  "27.11.2",
                        "type":  "Desktop",
-                       "goLive":  "1794287752599"
+                       "goLive":  "1796702649115"
+                   },
+                   {
+                       "buildId":  "PHSP",
+                       "platform":  "winarm64",
+                       "version":  "28.0.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796702616867"
+                   },
+                   {
+                       "buildId":  "PHSP",
+                       "platform":  "win64",
+                       "version":  "28.0.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796702616867"
+                   },
+                   {
+                       "buildId":  "PHSP",
+                       "platform":  "macuniversal",
+                       "version":  "28.0.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796702616867"
+                   },
+                   {
+                       "buildId":  "PHSP",
+                       "platform":  "win64",
+                       "version":  "27.11.2",
+                       "type":  "Desktop",
+                       "goLive":  "1796702649115"
                    }
                ],
     "displayName":  "Photoshop",

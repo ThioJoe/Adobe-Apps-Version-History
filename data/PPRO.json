@@ -492,41 +492,6 @@
                    },
                    {
                        "buildId":  "PPRO",
-                       "platform":  "win64",
-                       "version":  "27.0",
-                       "type":  "Desktop",
-                       "goLive":  "1794287342397"
-                   },
-                   {
-                       "buildId":  "PPRO",
-                       "platform":  "winarm64",
-                       "version":  "26.5.3",
-                       "type":  "Desktop",
-                       "goLive":  "1794287396220"
-                   },
-                   {
-                       "buildId":  "PPRO",
-                       "platform":  "win64",
-                       "version":  "26.5.3",
-                       "type":  "Desktop",
-                       "goLive":  "1794287396220"
-                   },
-                   {
-                       "buildId":  "PPRO",
-                       "platform":  "macarm64",
-                       "version":  "27.0",
-                       "type":  "Desktop",
-                       "goLive":  "1794287342397"
-                   },
-                   {
-                       "buildId":  "PPRO",
-                       "platform":  "winarm64",
-                       "version":  "27.0",
-                       "type":  "Desktop",
-                       "goLive":  "1794287342397"
-                   },
-                   {
-                       "buildId":  "PPRO",
                        "platform":  "macarm64",
                        "version":  "26.5.3",
                        "type":  "Desktop",
@@ -538,6 +503,62 @@
                        "version":  "26.5.3",
                        "type":  "Desktop",
                        "goLive":  "1794287396220"
+                   },
+                   {
+                       "buildId":  "PPRO",
+                       "platform":  "win64",
+                       "version":  "26.5.3",
+                       "type":  "Desktop",
+                       "goLive":  "1794287396220"
+                   },
+                   {
+                       "buildId":  "PPRO",
+                       "platform":  "winarm64",
+                       "version":  "26.5.3",
+                       "type":  "Desktop",
+                       "goLive":  "1794287396220"
+                   },
+                   {
+                       "buildId":  "PPRO",
+                       "platform":  "macarm64",
+                       "version":  "27.0",
+                       "type":  "Desktop",
+                       "goLive":  "1794287342397"
+                   },
+                   {
+                       "buildId":  "PPRO",
+                       "platform":  "win64",
+                       "version":  "27.0",
+                       "type":  "Desktop",
+                       "goLive":  "1794287342397"
+                   },
+                   {
+                       "buildId":  "PPRO",
+                       "platform":  "winarm64",
+                       "version":  "27.0",
+                       "type":  "Desktop",
+                       "goLive":  "1794287342397"
+                   },
+                   {
+                       "buildId":  "PPRO",
+                       "platform":  "winarm64",
+                       "version":  "27.0.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796663155516"
+                   },
+                   {
+                       "buildId":  "PPRO",
+                       "platform":  "macarm64",
+                       "version":  "27.0.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796663155516"
+                   },
+                   {
+                       "buildId":  "PPRO",
+                       "platform":  "win64",
+                       "version":  "27.0.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796663155516"
                    }
                ],
     "displayName":  "Premiere",
