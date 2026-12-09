@@ -828,6 +828,20 @@
                    },
                    {
                        "buildId":  "SBSTD",
+                       "platform":  "macarm64",
+                       "version":  "16.0.7",
+                       "type":  "Desktop",
+                       "goLive":  "1791451957856"
+                   },
+                   {
+                       "buildId":  "SBSTD",
+                       "platform":  "win64",
+                       "version":  "16.0.7",
+                       "type":  "Desktop",
+                       "goLive":  "1791451957856"
+                   },
+                   {
+                       "buildId":  "SBSTD",
                        "platform":  "osx10-64",
                        "version":  "9.3.0",
                        "type":  "Desktop",
@@ -842,17 +856,17 @@
                    },
                    {
                        "buildId":  "SBSTD",
-                       "platform":  "win64",
-                       "version":  "16.0.7",
+                       "platform":  "macarm64",
+                       "version":  "16.1.0",
                        "type":  "Desktop",
-                       "goLive":  "1791451957856"
+                       "goLive":  "1796722380117"
                    },
                    {
                        "buildId":  "SBSTD",
-                       "platform":  "macarm64",
-                       "version":  "16.0.7",
+                       "platform":  "win64",
+                       "version":  "16.1.0",
                        "type":  "Desktop",
-                       "goLive":  "1791451957856"
+                       "goLive":  "1796722380117"
                    }
                ],
     "displayName":  "Substance 3D Designer",

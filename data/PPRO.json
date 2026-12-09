@@ -541,13 +541,6 @@
                    },
                    {
                        "buildId":  "PPRO",
-                       "platform":  "winarm64",
-                       "version":  "27.0.1",
-                       "type":  "Desktop",
-                       "goLive":  "1796663155516"
-                   },
-                   {
-                       "buildId":  "PPRO",
                        "platform":  "macarm64",
                        "version":  "27.0.1",
                        "type":  "Desktop",
@@ -559,6 +552,41 @@
                        "version":  "27.0.1",
                        "type":  "Desktop",
                        "goLive":  "1796663155516"
+                   },
+                   {
+                       "buildId":  "PPRO",
+                       "platform":  "winarm64",
+                       "version":  "27.0.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796663155516"
+                   },
+                   {
+                       "buildId":  "PPRO",
+                       "platform":  "winarm64",
+                       "version":  "26.5.4",
+                       "type":  "Desktop",
+                       "goLive":  "1796747680466"
+                   },
+                   {
+                       "buildId":  "PPRO",
+                       "platform":  "osx10-64",
+                       "version":  "26.5.4",
+                       "type":  "Desktop",
+                       "goLive":  "1796747680466"
+                   },
+                   {
+                       "buildId":  "PPRO",
+                       "platform":  "macarm64",
+                       "version":  "26.5.4",
+                       "type":  "Desktop",
+                       "goLive":  "1796747680466"
+                   },
+                   {
+                       "buildId":  "PPRO",
+                       "platform":  "win64",
+                       "version":  "26.5.4",
+                       "type":  "Desktop",
+                       "goLive":  "1796747680466"
                    }
                ],
     "displayName":  "Premiere",

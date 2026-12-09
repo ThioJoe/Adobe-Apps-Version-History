@@ -2307,6 +2307,27 @@
                            "version":  "27.0.1",
                            "type":  "Desktop",
                            "goLive":  "1796663155516"
+                       },
+                       {
+                           "buildId":  "AEFT",
+                           "platform":  "winarm64",
+                           "version":  "26.5.4",
+                           "type":  "Desktop",
+                           "goLive":  "1796747680466"
+                       },
+                       {
+                           "buildId":  "AEFT",
+                           "platform":  "macuniversal",
+                           "version":  "26.5.4",
+                           "type":  "Desktop",
+                           "goLive":  "1796747680466"
+                       },
+                       {
+                           "buildId":  "AEFT",
+                           "platform":  "win64",
+                           "version":  "26.5.4",
+                           "type":  "Desktop",
+                           "goLive":  "1796747680466"
                        }
                    ],
         "displayName":  "After Effects",
@@ -2743,6 +2764,20 @@
                        {
                            "buildId":  "AICY",
                            "platform":  "macuniversal",
+                           "version":  "21.6.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796709027992"
+                       },
+                       {
+                           "buildId":  "AICY",
+                           "platform":  "win64",
+                           "version":  "21.6.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796708997835"
+                       },
+                       {
+                           "buildId":  "AICY",
+                           "platform":  "macuniversal",
                            "version":  "22.0",
                            "type":  "Desktop",
                            "goLive":  "1794287416517"
@@ -2763,17 +2798,24 @@
                        },
                        {
                            "buildId":  "AICY",
-                           "platform":  "macuniversal",
-                           "version":  "21.6.1",
+                           "platform":  "winarm64",
+                           "version":  "22.0.1",
                            "type":  "Desktop",
-                           "goLive":  "1796709027992"
+                           "goLive":  "1796720685022"
                        },
                        {
                            "buildId":  "AICY",
                            "platform":  "win64",
-                           "version":  "21.6.1",
+                           "version":  "22.0.1",
                            "type":  "Desktop",
-                           "goLive":  "1796708997835"
+                           "goLive":  "1796720685022"
+                       },
+                       {
+                           "buildId":  "AICY",
+                           "platform":  "macuniversal",
+                           "version":  "22.0.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796720702999"
                        }
                    ],
         "displayName":  "InCopy",
@@ -3237,6 +3279,13 @@
                        },
                        {
                            "buildId":  "AME",
+                           "platform":  "macarm64",
+                           "version":  "27.0.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796663155516"
+                       },
+                       {
+                           "buildId":  "AME",
                            "platform":  "win64",
                            "version":  "27.0.1",
                            "type":  "Desktop",
@@ -3251,10 +3300,31 @@
                        },
                        {
                            "buildId":  "AME",
-                           "platform":  "macarm64",
-                           "version":  "27.0.1",
+                           "platform":  "win64",
+                           "version":  "26.5.4",
                            "type":  "Desktop",
-                           "goLive":  "1796663155516"
+                           "goLive":  "1796747680466"
+                       },
+                       {
+                           "buildId":  "AME",
+                           "platform":  "macarm64",
+                           "version":  "26.5.4",
+                           "type":  "Desktop",
+                           "goLive":  "1796747680466"
+                       },
+                       {
+                           "buildId":  "AME",
+                           "platform":  "osx10-64",
+                           "version":  "26.5.4",
+                           "type":  "Desktop",
+                           "goLive":  "1796747680466"
+                       },
+                       {
+                           "buildId":  "AME",
+                           "platform":  "winarm64",
+                           "version":  "26.5.4",
+                           "type":  "Desktop",
+                           "goLive":  "1796747680466"
                        }
                    ],
         "displayName":  "Media Encoder",
@@ -3708,6 +3778,13 @@
                        },
                        {
                            "buildId":  "AUDT",
+                           "platform":  "macarm64",
+                           "version":  "27.0.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796663155516"
+                       },
+                       {
+                           "buildId":  "AUDT",
                            "platform":  "win64",
                            "version":  "27.0.1",
                            "type":  "Desktop",
@@ -3723,9 +3800,30 @@
                        {
                            "buildId":  "AUDT",
                            "platform":  "macarm64",
-                           "version":  "27.0.1",
+                           "version":  "26.5.4",
                            "type":  "Desktop",
-                           "goLive":  "1796663155516"
+                           "goLive":  "1796747680466"
+                       },
+                       {
+                           "buildId":  "AUDT",
+                           "platform":  "osx10-64",
+                           "version":  "26.5.4",
+                           "type":  "Desktop",
+                           "goLive":  "1796747680466"
+                       },
+                       {
+                           "buildId":  "AUDT",
+                           "platform":  "win64",
+                           "version":  "26.5.4",
+                           "type":  "Desktop",
+                           "goLive":  "1796747680466"
+                       },
+                       {
+                           "buildId":  "AUDT",
+                           "platform":  "winarm64",
+                           "version":  "26.5.4",
+                           "type":  "Desktop",
+                           "goLive":  "1796747680466"
                        }
                    ],
         "displayName":  "Audition",
@@ -5216,6 +5314,20 @@
                            "version":  "21.8.2",
                            "type":  "Desktop",
                            "goLive":  "1795789443909"
+                       },
+                       {
+                           "buildId":  "DRWV",
+                           "platform":  "macuniversal",
+                           "version":  "21.8.3",
+                           "type":  "Desktop",
+                           "goLive":  "1796738663018"
+                       },
+                       {
+                           "buildId":  "DRWV",
+                           "platform":  "win64",
+                           "version":  "21.8.3",
+                           "type":  "Desktop",
+                           "goLive":  "1796738663018"
                        }
                    ],
         "displayName":  "Dreamweaver",
@@ -7848,6 +7960,20 @@
                        {
                            "buildId":  "IDSN",
                            "platform":  "macuniversal",
+                           "version":  "21.6.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796709114871"
+                       },
+                       {
+                           "buildId":  "IDSN",
+                           "platform":  "win64",
+                           "version":  "21.6.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796709058377"
+                       },
+                       {
+                           "buildId":  "IDSN",
+                           "platform":  "macuniversal",
                            "version":  "22.0",
                            "type":  "Desktop",
                            "goLive":  "1793797425919"
@@ -7868,17 +7994,24 @@
                        },
                        {
                            "buildId":  "IDSN",
-                           "platform":  "macuniversal",
-                           "version":  "21.6.1",
+                           "platform":  "win64",
+                           "version":  "22.0.1",
                            "type":  "Desktop",
-                           "goLive":  "1796709114871"
+                           "goLive":  "1796720670501"
                        },
                        {
                            "buildId":  "IDSN",
-                           "platform":  "win64",
-                           "version":  "21.6.1",
+                           "platform":  "macuniversal",
+                           "version":  "22.0.1",
                            "type":  "Desktop",
-                           "goLive":  "1796709058377"
+                           "goLive":  "1796720648519"
+                       },
+                       {
+                           "buildId":  "IDSN",
+                           "platform":  "winarm64",
+                           "version":  "22.0.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796720670501"
                        }
                    ],
         "displayName":  "InDesign",
@@ -8538,7 +8671,7 @@
                        },
                        {
                            "buildId":  "ILST",
-                           "platform":  "winarm64",
+                           "platform":  "macuniversal",
                            "version":  "31.0",
                            "type":  "Desktop",
                            "goLive":  "1794287379662"
@@ -8552,10 +8685,45 @@
                        },
                        {
                            "buildId":  "ILST",
-                           "platform":  "macuniversal",
+                           "platform":  "winarm64",
                            "version":  "31.0",
                            "type":  "Desktop",
                            "goLive":  "1794287379662"
+                       },
+                       {
+                           "buildId":  "ILST",
+                           "platform":  "macuniversal",
+                           "version":  "31.0.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796751217258"
+                       },
+                       {
+                           "buildId":  "ILST",
+                           "platform":  "win64",
+                           "version":  "30.8.3",
+                           "type":  "Desktop",
+                           "goLive":  "1796751242951"
+                       },
+                       {
+                           "buildId":  "ILST",
+                           "platform":  "winarm64",
+                           "version":  "31.0.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796751217258"
+                       },
+                       {
+                           "buildId":  "ILST",
+                           "platform":  "win64",
+                           "version":  "31.0.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796751217258"
+                       },
+                       {
+                           "buildId":  "ILST",
+                           "platform":  "macuniversal",
+                           "version":  "30.8.3",
+                           "type":  "Desktop",
+                           "goLive":  "1796751242951"
                        }
                    ],
         "displayName":  "Illustrator",
@@ -12630,13 +12798,6 @@
                        },
                        {
                            "buildId":  "PPRO",
-                           "platform":  "winarm64",
-                           "version":  "27.0.1",
-                           "type":  "Desktop",
-                           "goLive":  "1796663155516"
-                       },
-                       {
-                           "buildId":  "PPRO",
                            "platform":  "macarm64",
                            "version":  "27.0.1",
                            "type":  "Desktop",
@@ -12648,6 +12809,41 @@
                            "version":  "27.0.1",
                            "type":  "Desktop",
                            "goLive":  "1796663155516"
+                       },
+                       {
+                           "buildId":  "PPRO",
+                           "platform":  "winarm64",
+                           "version":  "27.0.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796663155516"
+                       },
+                       {
+                           "buildId":  "PPRO",
+                           "platform":  "winarm64",
+                           "version":  "26.5.4",
+                           "type":  "Desktop",
+                           "goLive":  "1796747680466"
+                       },
+                       {
+                           "buildId":  "PPRO",
+                           "platform":  "osx10-64",
+                           "version":  "26.5.4",
+                           "type":  "Desktop",
+                           "goLive":  "1796747680466"
+                       },
+                       {
+                           "buildId":  "PPRO",
+                           "platform":  "macarm64",
+                           "version":  "26.5.4",
+                           "type":  "Desktop",
+                           "goLive":  "1796747680466"
+                       },
+                       {
+                           "buildId":  "PPRO",
+                           "platform":  "win64",
+                           "version":  "26.5.4",
+                           "type":  "Desktop",
+                           "goLive":  "1796747680466"
                        }
                    ],
         "displayName":  "Premiere",
@@ -13792,6 +13988,20 @@
                            "version":  "6.0.4",
                            "type":  "Desktop",
                            "goLive":  "1790242386490"
+                       },
+                       {
+                           "buildId":  "SBSTA",
+                           "platform":  "macarm64",
+                           "version":  "6.1.0",
+                           "type":  "Desktop",
+                           "goLive":  "1796722380117"
+                       },
+                       {
+                           "buildId":  "SBSTA",
+                           "platform":  "win64",
+                           "version":  "6.1.0",
+                           "type":  "Desktop",
+                           "goLive":  "1796722380117"
                        }
                    ],
         "displayName":  "Substance 3D Sampler",
@@ -14627,6 +14837,20 @@
                        },
                        {
                            "buildId":  "SBSTD",
+                           "platform":  "macarm64",
+                           "version":  "16.0.7",
+                           "type":  "Desktop",
+                           "goLive":  "1791451957856"
+                       },
+                       {
+                           "buildId":  "SBSTD",
+                           "platform":  "win64",
+                           "version":  "16.0.7",
+                           "type":  "Desktop",
+                           "goLive":  "1791451957856"
+                       },
+                       {
+                           "buildId":  "SBSTD",
                            "platform":  "osx10-64",
                            "version":  "9.3.0",
                            "type":  "Desktop",
@@ -14641,17 +14865,17 @@
                        },
                        {
                            "buildId":  "SBSTD",
-                           "platform":  "win64",
-                           "version":  "16.0.7",
+                           "platform":  "macarm64",
+                           "version":  "16.1.0",
                            "type":  "Desktop",
-                           "goLive":  "1791451957856"
+                           "goLive":  "1796722380117"
                        },
                        {
                            "buildId":  "SBSTD",
-                           "platform":  "macarm64",
-                           "version":  "16.0.7",
+                           "platform":  "win64",
+                           "version":  "16.1.0",
                            "type":  "Desktop",
-                           "goLive":  "1791451957856"
+                           "goLive":  "1796722380117"
                        }
                    ],
         "displayName":  "Substance 3D Designer",
@@ -15001,6 +15225,20 @@
                            "version":  "12.1.5",
                            "type":  "Desktop",
                            "goLive":  "1789466577013"
+                       },
+                       {
+                           "buildId":  "SBSTP",
+                           "platform":  "macarm64",
+                           "version":  "12.2.0",
+                           "type":  "Desktop",
+                           "goLive":  "1792575172336"
+                       },
+                       {
+                           "buildId":  "SBSTP",
+                           "platform":  "win64",
+                           "version":  "12.2.0",
+                           "type":  "Desktop",
+                           "goLive":  "1792575172336"
                        },
                        {
                            "buildId":  "SBSTP",
@@ -15508,17 +15746,17 @@
                        },
                        {
                            "buildId":  "SBSTP",
-                           "platform":  "win64",
-                           "version":  "12.2.0",
+                           "platform":  "macarm64",
+                           "version":  "12.2.1",
                            "type":  "Desktop",
-                           "goLive":  "1792575172336"
+                           "goLive":  "1796722380117"
                        },
                        {
                            "buildId":  "SBSTP",
-                           "platform":  "macarm64",
-                           "version":  "12.2.0",
+                           "platform":  "win64",
+                           "version":  "12.2.1",
                            "type":  "Desktop",
-                           "goLive":  "1792575172336"
+                           "goLive":  "1796722380117"
                        }
                    ],
         "displayName":  "Substance 3D Painter",

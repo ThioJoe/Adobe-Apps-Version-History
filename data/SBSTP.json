@@ -345,6 +345,20 @@
                    },
                    {
                        "buildId":  "SBSTP",
+                       "platform":  "macarm64",
+                       "version":  "12.2.0",
+                       "type":  "Desktop",
+                       "goLive":  "1792575172336"
+                   },
+                   {
+                       "buildId":  "SBSTP",
+                       "platform":  "win64",
+                       "version":  "12.2.0",
+                       "type":  "Desktop",
+                       "goLive":  "1792575172336"
+                   },
+                   {
+                       "buildId":  "SBSTP",
                        "platform":  "osx10-64",
                        "version":  "5.3.2",
                        "type":  "Desktop",
@@ -849,17 +863,17 @@
                    },
                    {
                        "buildId":  "SBSTP",
-                       "platform":  "win64",
-                       "version":  "12.2.0",
+                       "platform":  "macarm64",
+                       "version":  "12.2.1",
                        "type":  "Desktop",
-                       "goLive":  "1792575172336"
+                       "goLive":  "1796722380117"
                    },
                    {
                        "buildId":  "SBSTP",
-                       "platform":  "macarm64",
-                       "version":  "12.2.0",
+                       "platform":  "win64",
+                       "version":  "12.2.1",
                        "type":  "Desktop",
-                       "goLive":  "1792575172336"
+                       "goLive":  "1796722380117"
                    }
                ],
     "displayName":  "Substance 3D Painter",

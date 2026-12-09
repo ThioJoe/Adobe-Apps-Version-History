@@ -167,6 +167,20 @@
                        "version":  "21.8.2",
                        "type":  "Desktop",
                        "goLive":  "1795789443909"
+                   },
+                   {
+                       "buildId":  "DRWV",
+                       "platform":  "macuniversal",
+                       "version":  "21.8.3",
+                       "type":  "Desktop",
+                       "goLive":  "1796738663018"
+                   },
+                   {
+                       "buildId":  "DRWV",
+                       "platform":  "win64",
+                       "version":  "21.8.3",
+                       "type":  "Desktop",
+                       "goLive":  "1796738663018"
                    }
                ],
     "displayName":  "Dreamweaver",

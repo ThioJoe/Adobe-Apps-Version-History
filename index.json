@@ -10,12 +10,12 @@
         "id":  "KANC"
     },
     {
-        "buildCount":  69,
+        "buildCount":  74,
         "displayName":  "Illustrator",
         "id":  "ILST"
     },
     {
-        "buildCount":  63,
+        "buildCount":  66,
         "displayName":  "InDesign",
         "id":  "IDSN"
     },
@@ -125,17 +125,17 @@
         "id":  "SHPR"
     },
     {
-        "buildCount":  123,
+        "buildCount":  125,
         "displayName":  "Substance 3D Painter",
         "id":  "SBSTP"
     },
     {
-        "buildCount":  126,
+        "buildCount":  128,
         "displayName":  "Substance 3D Sampler",
         "id":  "SBSTA"
     },
     {
-        "buildCount":  122,
+        "buildCount":  124,
         "displayName":  "Substance 3D Designer",
         "id":  "SBSTD"
     },
@@ -220,7 +220,7 @@
         "id":  "PHSPBETA"
     },
     {
-        "buildCount":  80,
+        "buildCount":  84,
         "displayName":  "Premiere",
         "id":  "PPRO"
     },
@@ -250,7 +250,7 @@
         "id":  "ASCT"
     },
     {
-        "buildCount":  34,
+        "buildCount":  38,
         "displayName":  "Audition",
         "id":  "AUDT"
     },
@@ -285,7 +285,7 @@
         "id":  "COCM"
     },
     {
-        "buildCount":  52,
+        "buildCount":  55,
         "displayName":  "After Effects",
         "id":  "AEFT"
     },
@@ -310,7 +310,7 @@
         "id":  "ACAI"
     },
     {
-        "buildCount":  47,
+        "buildCount":  50,
         "displayName":  "InCopy",
         "id":  "AICY"
     },
@@ -335,7 +335,7 @@
         "id":  "AICYBETA"
     },
     {
-        "buildCount":  64,
+        "buildCount":  68,
         "displayName":  "Media Encoder",
         "id":  "AME"
     },
@@ -405,7 +405,7 @@
         "id":  "DIST"
     },
     {
-        "buildCount":  24,
+        "buildCount":  26,
         "displayName":  "Dreamweaver",
         "id":  "DRWV"
     },

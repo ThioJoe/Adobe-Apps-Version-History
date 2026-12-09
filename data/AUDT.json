@@ -219,6 +219,13 @@
                    },
                    {
                        "buildId":  "AUDT",
+                       "platform":  "macarm64",
+                       "version":  "27.0.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796663155516"
+                   },
+                   {
+                       "buildId":  "AUDT",
                        "platform":  "win64",
                        "version":  "27.0.1",
                        "type":  "Desktop",
@@ -234,9 +241,30 @@
                    {
                        "buildId":  "AUDT",
                        "platform":  "macarm64",
-                       "version":  "27.0.1",
+                       "version":  "26.5.4",
                        "type":  "Desktop",
-                       "goLive":  "1796663155516"
+                       "goLive":  "1796747680466"
+                   },
+                   {
+                       "buildId":  "AUDT",
+                       "platform":  "osx10-64",
+                       "version":  "26.5.4",
+                       "type":  "Desktop",
+                       "goLive":  "1796747680466"
+                   },
+                   {
+                       "buildId":  "AUDT",
+                       "platform":  "win64",
+                       "version":  "26.5.4",
+                       "type":  "Desktop",
+                       "goLive":  "1796747680466"
+                   },
+                   {
+                       "buildId":  "AUDT",
+                       "platform":  "winarm64",
+                       "version":  "26.5.4",
+                       "type":  "Desktop",
+                       "goLive":  "1796747680466"
                    }
                ],
     "displayName":  "Audition",
