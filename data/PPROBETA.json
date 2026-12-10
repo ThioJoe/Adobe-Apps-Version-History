@@ -107,6 +107,13 @@
                    },
                    {
                        "buildId":  "PPROBETA",
+                       "platform":  "macarm64",
+                       "version":  "27.1",
+                       "type":  "Desktop",
+                       "goLive":  "1790881359276"
+                   },
+                   {
+                       "buildId":  "PPROBETA",
                        "platform":  "win64",
                        "version":  "27.1",
                        "type":  "Desktop",
@@ -121,10 +128,17 @@
                    },
                    {
                        "buildId":  "PPROBETA",
-                       "platform":  "macarm64",
-                       "version":  "27.1",
+                       "platform":  "winarm64",
+                       "version":  "27.2",
                        "type":  "Desktop",
-                       "goLive":  "1790881359276"
+                       "goLive":  "1796816274248"
+                   },
+                   {
+                       "buildId":  "PPROBETA",
+                       "platform":  "macarm64",
+                       "version":  "27.2",
+                       "type":  "Desktop",
+                       "goLive":  "1796840588906"
                    }
                ],
     "displayName":  "Premiere (Beta)",

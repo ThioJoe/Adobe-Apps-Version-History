@@ -100,6 +100,13 @@
                    },
                    {
                        "buildId":  "AUDTBETA",
+                       "platform":  "win64",
+                       "version":  "27.1",
+                       "type":  "Desktop",
+                       "goLive":  "1791403216503"
+                   },
+                   {
+                       "buildId":  "AUDTBETA",
                        "platform":  "winarm64",
                        "version":  "27.1",
                        "type":  "Desktop",
@@ -107,10 +114,17 @@
                    },
                    {
                        "buildId":  "AUDTBETA",
-                       "platform":  "win64",
-                       "version":  "27.1",
+                       "platform":  "macarm64",
+                       "version":  "27.2",
                        "type":  "Desktop",
-                       "goLive":  "1791403216503"
+                       "goLive":  "1796831908021"
+                   },
+                   {
+                       "buildId":  "AUDTBETA",
+                       "platform":  "win64",
+                       "version":  "27.2",
+                       "type":  "Desktop",
+                       "goLive":  "1796838168153"
                    }
                ],
     "displayName":  "Audition (Beta)",

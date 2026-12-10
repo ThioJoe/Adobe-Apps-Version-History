@@ -296,6 +296,20 @@
                    },
                    {
                        "buildId":  "LIBS",
+                       "platform":  "macarm64",
+                       "version":  "4.20.2",
+                       "type":  "Desktop",
+                       "goLive":  "1796274075340"
+                   },
+                   {
+                       "buildId":  "LIBS",
+                       "platform":  "osx10-64",
+                       "version":  "4.20.2",
+                       "type":  "Desktop",
+                       "goLive":  "1796274075340"
+                   },
+                   {
+                       "buildId":  "LIBS",
                        "platform":  "win32",
                        "version":  "4.20.2",
                        "type":  "Desktop",
@@ -311,16 +325,30 @@
                    {
                        "buildId":  "LIBS",
                        "platform":  "osx10-64",
-                       "version":  "4.20.2",
+                       "version":  "4.20.3",
                        "type":  "Desktop",
-                       "goLive":  "1796274075340"
+                       "goLive":  "1796875688460"
+                   },
+                   {
+                       "buildId":  "LIBS",
+                       "platform":  "winarm64",
+                       "version":  "4.20.3",
+                       "type":  "Desktop",
+                       "goLive":  "1796875688460"
+                   },
+                   {
+                       "buildId":  "LIBS",
+                       "platform":  "win32",
+                       "version":  "4.20.3",
+                       "type":  "Desktop",
+                       "goLive":  "1796875688460"
                    },
                    {
                        "buildId":  "LIBS",
                        "platform":  "macarm64",
-                       "version":  "4.20.2",
+                       "version":  "4.20.3",
                        "type":  "Desktop",
-                       "goLive":  "1796274075340"
+                       "goLive":  "1796875688460"
                    }
                ],
     "displayName":  "CC Library",

@@ -185,7 +185,7 @@
         "id":  "LRCCPR"
     },
     {
-        "buildCount":  46,
+        "buildCount":  50,
         "displayName":  "CC Library",
         "id":  "LIBS"
     },
@@ -210,7 +210,7 @@
         "id":  "PSXUWP"
     },
     {
-        "buildCount":  18,
+        "buildCount":  20,
         "displayName":  "Premiere (Beta)",
         "id":  "PPROBETA"
     },
@@ -240,7 +240,7 @@
         "id":  "CDEC"
     },
     {
-        "buildCount":  16,
+        "buildCount":  18,
         "displayName":  "Audition (Beta)",
         "id":  "AUDTBETA"
     },
@@ -325,7 +325,7 @@
         "id":  "APRO"
     },
     {
-        "buildCount":  19,
+        "buildCount":  21,
         "displayName":  "Media Encoder (Beta)",
         "id":  "AMEBETA"
     },

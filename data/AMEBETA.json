@@ -132,6 +132,20 @@
                        "version":  "27.1",
                        "type":  "Desktop",
                        "goLive":  "1792056645970"
+                   },
+                   {
+                       "buildId":  "AMEBETA",
+                       "platform":  "macarm64",
+                       "version":  "27.2",
+                       "type":  "Desktop",
+                       "goLive":  "1796890716283"
+                   },
+                   {
+                       "buildId":  "AMEBETA",
+                       "platform":  "win64",
+                       "version":  "27.2",
+                       "type":  "Desktop",
+                       "goLive":  "1796889673577"
                    }
                ],
     "displayName":  "Media Encoder (Beta)",

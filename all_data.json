@@ -3464,6 +3464,20 @@
                            "version":  "27.1",
                            "type":  "Desktop",
                            "goLive":  "1792056645970"
+                       },
+                       {
+                           "buildId":  "AMEBETA",
+                           "platform":  "macarm64",
+                           "version":  "27.2",
+                           "type":  "Desktop",
+                           "goLive":  "1796890716283"
+                       },
+                       {
+                           "buildId":  "AMEBETA",
+                           "platform":  "win64",
+                           "version":  "27.2",
+                           "type":  "Desktop",
+                           "goLive":  "1796889673577"
                        }
                    ],
         "displayName":  "Media Encoder (Beta)",
@@ -3931,6 +3945,13 @@
                        },
                        {
                            "buildId":  "AUDTBETA",
+                           "platform":  "win64",
+                           "version":  "27.1",
+                           "type":  "Desktop",
+                           "goLive":  "1791403216503"
+                       },
+                       {
+                           "buildId":  "AUDTBETA",
                            "platform":  "winarm64",
                            "version":  "27.1",
                            "type":  "Desktop",
@@ -3938,10 +3959,17 @@
                        },
                        {
                            "buildId":  "AUDTBETA",
-                           "platform":  "win64",
-                           "version":  "27.1",
+                           "platform":  "macarm64",
+                           "version":  "27.2",
                            "type":  "Desktop",
-                           "goLive":  "1791403216503"
+                           "goLive":  "1796831908021"
+                       },
+                       {
+                           "buildId":  "AUDTBETA",
+                           "platform":  "win64",
+                           "version":  "27.2",
+                           "type":  "Desktop",
+                           "goLive":  "1796838168153"
                        }
                    ],
         "displayName":  "Audition (Beta)",
@@ -10446,6 +10474,20 @@
                        },
                        {
                            "buildId":  "LIBS",
+                           "platform":  "macarm64",
+                           "version":  "4.20.2",
+                           "type":  "Desktop",
+                           "goLive":  "1796274075340"
+                       },
+                       {
+                           "buildId":  "LIBS",
+                           "platform":  "osx10-64",
+                           "version":  "4.20.2",
+                           "type":  "Desktop",
+                           "goLive":  "1796274075340"
+                       },
+                       {
+                           "buildId":  "LIBS",
                            "platform":  "win32",
                            "version":  "4.20.2",
                            "type":  "Desktop",
@@ -10461,16 +10503,30 @@
                        {
                            "buildId":  "LIBS",
                            "platform":  "osx10-64",
-                           "version":  "4.20.2",
+                           "version":  "4.20.3",
                            "type":  "Desktop",
-                           "goLive":  "1796274075340"
+                           "goLive":  "1796875688460"
+                       },
+                       {
+                           "buildId":  "LIBS",
+                           "platform":  "winarm64",
+                           "version":  "4.20.3",
+                           "type":  "Desktop",
+                           "goLive":  "1796875688460"
+                       },
+                       {
+                           "buildId":  "LIBS",
+                           "platform":  "win32",
+                           "version":  "4.20.3",
+                           "type":  "Desktop",
+                           "goLive":  "1796875688460"
                        },
                        {
                            "buildId":  "LIBS",
                            "platform":  "macarm64",
-                           "version":  "4.20.2",
+                           "version":  "4.20.3",
                            "type":  "Desktop",
-                           "goLive":  "1796274075340"
+                           "goLive":  "1796875688460"
                        }
                    ],
         "displayName":  "CC Library",
@@ -12958,6 +13014,13 @@
                        },
                        {
                            "buildId":  "PPROBETA",
+                           "platform":  "macarm64",
+                           "version":  "27.1",
+                           "type":  "Desktop",
+                           "goLive":  "1790881359276"
+                       },
+                       {
+                           "buildId":  "PPROBETA",
                            "platform":  "win64",
                            "version":  "27.1",
                            "type":  "Desktop",
@@ -12972,10 +13035,17 @@
                        },
                        {
                            "buildId":  "PPROBETA",
-                           "platform":  "macarm64",
-                           "version":  "27.1",
+                           "platform":  "winarm64",
+                           "version":  "27.2",
                            "type":  "Desktop",
-                           "goLive":  "1790881359276"
+                           "goLive":  "1796816274248"
+                       },
+                       {
+                           "buildId":  "PPROBETA",
+                           "platform":  "macarm64",
+                           "version":  "27.2",
+                           "type":  "Desktop",
+                           "goLive":  "1796840588906"
                        }
                    ],
         "displayName":  "Premiere (Beta)",
