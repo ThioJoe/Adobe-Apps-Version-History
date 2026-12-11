@@ -128,6 +128,13 @@
                    },
                    {
                        "buildId":  "PPROBETA",
+                       "platform":  "macarm64",
+                       "version":  "27.2",
+                       "type":  "Desktop",
+                       "goLive":  "1796840588906"
+                   },
+                   {
+                       "buildId":  "PPROBETA",
                        "platform":  "winarm64",
                        "version":  "27.2",
                        "type":  "Desktop",
@@ -135,10 +142,10 @@
                    },
                    {
                        "buildId":  "PPROBETA",
-                       "platform":  "macarm64",
+                       "platform":  "win64",
                        "version":  "27.2",
                        "type":  "Desktop",
-                       "goLive":  "1796840588906"
+                       "goLive":  "1796929552322"
                    }
                ],
     "displayName":  "Premiere (Beta)",
