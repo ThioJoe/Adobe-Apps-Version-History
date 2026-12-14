@@ -521,6 +521,34 @@
                    {
                        "buildId":  "KCCC",
                        "platform":  "macarm64",
+                       "version":  "6.11.0",
+                       "type":  "Desktop",
+                       "goLive":  "1791284342386"
+                   },
+                   {
+                       "buildId":  "KCCC",
+                       "platform":  "osx10",
+                       "version":  "6.11.0",
+                       "type":  "Desktop",
+                       "goLive":  "1791284714639"
+                   },
+                   {
+                       "buildId":  "KCCC",
+                       "platform":  "win64",
+                       "version":  "6.11.0",
+                       "type":  "Desktop",
+                       "goLive":  "1791285078912"
+                   },
+                   {
+                       "buildId":  "KCCC",
+                       "platform":  "winarm64",
+                       "version":  "6.11.0",
+                       "type":  "Desktop",
+                       "goLive":  "1791285484868"
+                   },
+                   {
+                       "buildId":  "KCCC",
+                       "platform":  "macarm64",
                        "version":  "6.2.0",
                        "type":  "Desktop",
                        "goLive":  "1714465478796"
@@ -800,31 +828,31 @@
                    },
                    {
                        "buildId":  "KCCC",
-                       "platform":  "macarm64",
-                       "version":  "6.11.0",
+                       "platform":  "win64",
+                       "version":  "6.11.1",
                        "type":  "Desktop",
-                       "goLive":  "1791284342386"
+                       "goLive":  "1796811805762"
                    },
                    {
                        "buildId":  "KCCC",
                        "platform":  "winarm64",
-                       "version":  "6.11.0",
+                       "version":  "6.11.1",
                        "type":  "Desktop",
-                       "goLive":  "1791285484868"
+                       "goLive":  "1796811547176"
+                   },
+                   {
+                       "buildId":  "KCCC",
+                       "platform":  "macarm64",
+                       "version":  "6.11.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796812287858"
                    },
                    {
                        "buildId":  "KCCC",
                        "platform":  "osx10",
-                       "version":  "6.11.0",
+                       "version":  "6.11.1",
                        "type":  "Desktop",
-                       "goLive":  "1791284714639"
-                   },
-                   {
-                       "buildId":  "KCCC",
-                       "platform":  "win64",
-                       "version":  "6.11.0",
-                       "type":  "Desktop",
-                       "goLive":  "1791285078912"
+                       "goLive":  "1796812052934"
                    }
                ],
     "displayName":  "Creative Cloud",
