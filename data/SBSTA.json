@@ -895,6 +895,20 @@
                        "version":  "6.1.0",
                        "type":  "Desktop",
                        "goLive":  "1796722380117"
+                   },
+                   {
+                       "buildId":  "SBSTA",
+                       "platform":  "win64",
+                       "version":  "6.1.1",
+                       "type":  "Desktop",
+                       "goLive":  "1797327218641"
+                   },
+                   {
+                       "buildId":  "SBSTA",
+                       "platform":  "macarm64",
+                       "version":  "6.1.1",
+                       "type":  "Desktop",
+                       "goLive":  "1797327218641"
                    }
                ],
     "displayName":  "Substance 3D Sampler",

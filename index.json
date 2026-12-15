@@ -45,7 +45,7 @@
         "id":  "KCCC"
     },
     {
-        "buildCount":  54,
+        "buildCount":  56,
         "displayName":  "Bridge",
         "id":  "KBRG"
     },
@@ -130,12 +130,12 @@
         "id":  "SBSTP"
     },
     {
-        "buildCount":  128,
+        "buildCount":  130,
         "displayName":  "Substance 3D Sampler",
         "id":  "SBSTA"
     },
     {
-        "buildCount":  124,
+        "buildCount":  126,
         "displayName":  "Substance 3D Designer",
         "id":  "SBSTD"
     },
@@ -240,7 +240,7 @@
         "id":  "CDEC"
     },
     {
-        "buildCount":  18,
+        "buildCount":  19,
         "displayName":  "Audition (Beta)",
         "id":  "AUDTBETA"
     },
@@ -290,7 +290,7 @@
         "id":  "AEFT"
     },
     {
-        "buildCount":  18,
+        "buildCount":  21,
         "displayName":  "After Effects (Beta)",
         "id":  "AEFTBETA"
     },

@@ -125,6 +125,13 @@
                        "version":  "27.2",
                        "type":  "Desktop",
                        "goLive":  "1796838168153"
+                   },
+                   {
+                       "buildId":  "AUDTBETA",
+                       "platform":  "winarm64",
+                       "version":  "27.2",
+                       "type":  "Desktop",
+                       "goLive":  "1797355131762"
                    }
                ],
     "displayName":  "Audition (Beta)",
