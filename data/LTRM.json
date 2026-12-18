@@ -339,6 +339,20 @@
                    {
                        "buildId":  "LTRM",
                        "platform":  "macuniversal",
+                       "version":  "15.6.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796702678398"
+                   },
+                   {
+                       "buildId":  "LTRM",
+                       "platform":  "win64",
+                       "version":  "15.6.1",
+                       "type":  "Desktop",
+                       "goLive":  "1796702678398"
+                   },
+                   {
+                       "buildId":  "LTRM",
+                       "platform":  "macuniversal",
                        "version":  "16.0",
                        "type":  "Desktop",
                        "goLive":  "1794287410487"
@@ -366,17 +380,17 @@
                    },
                    {
                        "buildId":  "LTRM",
-                       "platform":  "win64",
-                       "version":  "15.6.1",
+                       "platform":  "macuniversal",
+                       "version":  "16.1",
                        "type":  "Desktop",
-                       "goLive":  "1796702678398"
+                       "goLive":  "1797527258632"
                    },
                    {
                        "buildId":  "LTRM",
-                       "platform":  "macuniversal",
-                       "version":  "15.6.1",
+                       "platform":  "win64",
+                       "version":  "16.1",
                        "type":  "Desktop",
-                       "goLive":  "1796702678398"
+                       "goLive":  "1797527258632"
                    }
                ],
     "displayName":  "Lightroom Classic",

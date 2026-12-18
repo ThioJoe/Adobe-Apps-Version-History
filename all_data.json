@@ -1793,6 +1793,27 @@
                        },
                        {
                            "buildId":  "ACR",
+                           "platform":  "macuniversal",
+                           "version":  "19.0.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796702738392"
+                       },
+                       {
+                           "buildId":  "ACR",
+                           "platform":  "win32",
+                           "version":  "19.0.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796702738392"
+                       },
+                       {
+                           "buildId":  "ACR",
+                           "platform":  "winarm64",
+                           "version":  "19.0.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796702738392"
+                       },
+                       {
+                           "buildId":  "ACR",
                            "platform":  "osx10-64",
                            "version":  "9.10",
                            "type":  "Desktop",
@@ -1920,23 +1941,23 @@
                        {
                            "buildId":  "ACR",
                            "platform":  "winarm64",
-                           "version":  "19.0.1",
+                           "version":  "19.1",
                            "type":  "Desktop",
-                           "goLive":  "1796702738392"
-                       },
-                       {
-                           "buildId":  "ACR",
-                           "platform":  "win32",
-                           "version":  "19.0.1",
-                           "type":  "Desktop",
-                           "goLive":  "1796702738392"
+                           "goLive":  "1797527333520"
                        },
                        {
                            "buildId":  "ACR",
                            "platform":  "macuniversal",
-                           "version":  "19.0.1",
+                           "version":  "19.1",
                            "type":  "Desktop",
-                           "goLive":  "1796702738392"
+                           "goLive":  "1797527333520"
+                       },
+                       {
+                           "buildId":  "ACR",
+                           "platform":  "win32",
+                           "version":  "19.1",
+                           "type":  "Desktop",
+                           "goLive":  "1797527333520"
                        }
                    ],
         "displayName":  "Camera Raw",
@@ -10656,6 +10677,27 @@
                        {
                            "buildId":  "LRCC",
                            "platform":  "macuniversal",
+                           "version":  "10.0.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796702633868"
+                       },
+                       {
+                           "buildId":  "LRCC",
+                           "platform":  "win64",
+                           "version":  "10.0.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796702633868"
+                       },
+                       {
+                           "buildId":  "LRCC",
+                           "platform":  "winarm64",
+                           "version":  "10.0.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796702633868"
+                       },
+                       {
+                           "buildId":  "LRCC",
+                           "platform":  "macuniversal",
                            "version":  "6.5",
                            "type":  "Desktop",
                            "goLive":  "1692245108650"
@@ -11076,23 +11118,23 @@
                        {
                            "buildId":  "LRCC",
                            "platform":  "win64",
-                           "version":  "10.0.1",
+                           "version":  "10.1",
                            "type":  "Desktop",
-                           "goLive":  "1796702633868"
-                       },
-                       {
-                           "buildId":  "LRCC",
-                           "platform":  "winarm64",
-                           "version":  "10.0.1",
-                           "type":  "Desktop",
-                           "goLive":  "1796702633868"
+                           "goLive":  "1797527014115"
                        },
                        {
                            "buildId":  "LRCC",
                            "platform":  "macuniversal",
-                           "version":  "10.0.1",
+                           "version":  "10.1",
                            "type":  "Desktop",
-                           "goLive":  "1796702633868"
+                           "goLive":  "1797527014115"
+                       },
+                       {
+                           "buildId":  "LRCC",
+                           "platform":  "winarm64",
+                           "version":  "10.1",
+                           "type":  "Desktop",
+                           "goLive":  "1797527014115"
                        }
                    ],
         "displayName":  "Lightroom",
@@ -11459,6 +11501,20 @@
                        {
                            "buildId":  "LTRM",
                            "platform":  "macuniversal",
+                           "version":  "15.6.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796702678398"
+                       },
+                       {
+                           "buildId":  "LTRM",
+                           "platform":  "win64",
+                           "version":  "15.6.1",
+                           "type":  "Desktop",
+                           "goLive":  "1796702678398"
+                       },
+                       {
+                           "buildId":  "LTRM",
+                           "platform":  "macuniversal",
                            "version":  "16.0",
                            "type":  "Desktop",
                            "goLive":  "1794287410487"
@@ -11486,17 +11542,17 @@
                        },
                        {
                            "buildId":  "LTRM",
-                           "platform":  "win64",
-                           "version":  "15.6.1",
+                           "platform":  "macuniversal",
+                           "version":  "16.1",
                            "type":  "Desktop",
-                           "goLive":  "1796702678398"
+                           "goLive":  "1797527258632"
                        },
                        {
                            "buildId":  "LTRM",
-                           "platform":  "macuniversal",
-                           "version":  "15.6.1",
+                           "platform":  "win64",
+                           "version":  "16.1",
                            "type":  "Desktop",
-                           "goLive":  "1796702678398"
+                           "goLive":  "1797527258632"
                        }
                    ],
         "displayName":  "Lightroom Classic",
@@ -12136,6 +12192,27 @@
                        {
                            "buildId":  "PHSP",
                            "platform":  "macuniversal",
+                           "version":  "27.11.2",
+                           "type":  "Desktop",
+                           "goLive":  "1796702649115"
+                       },
+                       {
+                           "buildId":  "PHSP",
+                           "platform":  "win64",
+                           "version":  "27.11.2",
+                           "type":  "Desktop",
+                           "goLive":  "1796702649115"
+                       },
+                       {
+                           "buildId":  "PHSP",
+                           "platform":  "winarm64",
+                           "version":  "27.11.2",
+                           "type":  "Desktop",
+                           "goLive":  "1796702649115"
+                       },
+                       {
+                           "buildId":  "PHSP",
+                           "platform":  "macuniversal",
                            "version":  "27.2",
                            "type":  "Desktop",
                            "goLive":  "1765947718308"
@@ -12339,16 +12416,16 @@
                        {
                            "buildId":  "PHSP",
                            "platform":  "macuniversal",
-                           "version":  "27.11.2",
+                           "version":  "28.0.1",
                            "type":  "Desktop",
-                           "goLive":  "1796702649115"
+                           "goLive":  "1796702616867"
                        },
                        {
                            "buildId":  "PHSP",
-                           "platform":  "winarm64",
-                           "version":  "27.11.2",
+                           "platform":  "win64",
+                           "version":  "28.0.1",
                            "type":  "Desktop",
-                           "goLive":  "1796702649115"
+                           "goLive":  "1796702616867"
                        },
                        {
                            "buildId":  "PHSP",
@@ -12360,23 +12437,23 @@
                        {
                            "buildId":  "PHSP",
                            "platform":  "win64",
-                           "version":  "28.0.1",
+                           "version":  "28.1",
                            "type":  "Desktop",
-                           "goLive":  "1796702616867"
+                           "goLive":  "1797526963439"
+                       },
+                       {
+                           "buildId":  "PHSP",
+                           "platform":  "winarm64",
+                           "version":  "28.1",
+                           "type":  "Desktop",
+                           "goLive":  "1797526963439"
                        },
                        {
                            "buildId":  "PHSP",
                            "platform":  "macuniversal",
-                           "version":  "28.0.1",
+                           "version":  "28.1",
                            "type":  "Desktop",
-                           "goLive":  "1796702616867"
-                       },
-                       {
-                           "buildId":  "PHSP",
-                           "platform":  "win64",
-                           "version":  "27.11.2",
-                           "type":  "Desktop",
-                           "goLive":  "1796702649115"
+                           "goLive":  "1797526963439"
                        }
                    ],
         "displayName":  "Photoshop",

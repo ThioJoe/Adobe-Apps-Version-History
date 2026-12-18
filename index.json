@@ -170,7 +170,7 @@
         "id":  "TAPI"
     },
     {
-        "buildCount":  54,
+        "buildCount":  56,
         "displayName":  "Lightroom Classic",
         "id":  "LTRM"
     },
@@ -190,12 +190,12 @@
         "id":  "LIBS"
     },
     {
-        "buildCount":  66,
+        "buildCount":  69,
         "displayName":  "Lightroom",
         "id":  "LRCC"
     },
     {
-        "buildCount":  116,
+        "buildCount":  119,
         "displayName":  "Photoshop",
         "id":  "PHSP"
     },
@@ -295,7 +295,7 @@
         "id":  "AEFTBETA"
     },
     {
-        "buildCount":  243,
+        "buildCount":  246,
         "displayName":  "Camera Raw",
         "id":  "ACR"
     },
